@@ -285,4 +285,4 @@ tests/                    # definition, paper-equivalence and TSFLab checkpoint 
 
 ## 🙏 Acknowledgements
 
-Our experiments are built on [Time-Series-Library](https://github.com/thuml/Time-Series-Library). We also thank the authors of [TFB](https://github.com/decisionintelligence/TFB) for their benchmark. For questions, please open an issue or contact `angyan@ustc.edu.cn` or `wbw2024@ustc.edu.cn`.
+Our experiments are built on [Time-Series-Library](https://github.com/thuml/Time-Series-Library). We also thank the authors of [TFB](https://github.com/decisionintelligence/TFB) for their benchmark. For questions, please open an issue.
