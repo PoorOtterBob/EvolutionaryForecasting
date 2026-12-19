@@ -286,3 +286,7 @@ tests/                    # definition, paper-equivalence and TSFLab checkpoint 
 ## 🙏 Acknowledgements
 
 Our experiments are built on [Time-Series-Library](https://github.com/thuml/Time-Series-Library). We also thank the authors of [TFB](https://github.com/decisionintelligence/TFB) for their benchmark. For questions, please open an issue.
+
+## 📜 License
+
+This project is released under the [MIT License](LICENSE).
